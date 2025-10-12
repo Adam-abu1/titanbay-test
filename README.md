@@ -291,6 +291,8 @@ The objective of this task is to implement a **RESTful API** that:
 - John Doe FO → Growth Fund II ($20M)
 - HNW → Real Estate Opportunities ($10M)
 
+## Future Additions and Improvements
+
 | Feature |Description |
 | ------ | ------ |
 | **Service Layer Refactor** | Introduce a `/services` directory to separate business logic (database and processing) from route definitions. This improves testability, readability, and scalability as the codebase grows. |
